@@ -1,0 +1,33 @@
+id = "es"
+name = "Español"
+language = "Español"
+
+[[pattern]]
+tag = "vowel_length"
+prior = 0.45
+note = "西语只有 5 个元音，不分长短：ship ↔ sheep"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.30
+note = "b/v 在西语里是同一个音：very → berry"
+
+[[pattern]]
+tag = "voicing"
+prior = 0.35
+note = "/z/ 读成 /s/：zoo → soo，is → iss"
+
+[[pattern]]
+tag = "th"
+prior = 0.35
+note = "拉美西语常把 th 读成 t / d"
+
+[[pattern]]
+tag = "ae"
+prior = 0.40
+note = "/æ/ 读成 /a/：cat → cot"
+
+[[pattern]]
+tag = "final_drop"
+prior = 0.20
+note = "西语词尾辅音少，-ed、-s 结尾易丢"

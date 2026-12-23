@@ -1,0 +1,33 @@
+id = "ko"
+name = "한국어"
+language = "한국어"
+
+[[pattern]]
+tag = "f_h"
+prior = 0.30
+note = "韩语没有 /f/，常读成 /p/ 或 /h/：coffee → copy"
+
+[[pattern]]
+tag = "r_l"
+prior = 0.35
+note = "ㄹ 兼任 r 和 l：right ↔ light"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.30
+note = "/v/ 读成 /b/：very → bery"
+
+[[pattern]]
+tag = "th"
+prior = 0.50
+note = "th 读成 s / d"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.25
+note = "辅音结尾后补“으”：book → booku"
+
+[[pattern]]
+tag = "voicing"
+prior = 0.30
+note = "韩语不区分 z/s：zoo → joo / soo"

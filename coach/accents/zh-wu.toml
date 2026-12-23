@@ -1,0 +1,19 @@
+id = "zh-wu"
+name = "江浙沪（吴语区）"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "ng_n"
+prior = 0.35
+note = "吴语前后鼻音合并：sing ↔ sin"
+
+[[pattern]]
+tag = "ae"
+prior = 0.40
+note = "/æ/ 常读成 /ɛ/：bad → bed"
+
+[[pattern]]
+tag = "voicing"
+prior = 0.15
+note = "吴语保留浊音，清浊问题相对较少"

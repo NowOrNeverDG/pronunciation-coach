@@ -1,0 +1,23 @@
+id = "hi"
+name = "Indian languages (Hindi etc.)"
+language = "Indian languages"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.45
+note = "印地语只有一个 व，v 和 w 合并：very ↔ wery，wine ↔ vine"
+
+[[pattern]]
+tag = "th"
+prior = 0.40
+note = "th 读成齿音 t / d：think → tink"
+
+[[pattern]]
+tag = "voicing"
+prior = 0.15
+note = "z 常读成 j：zero → jero"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.10
+note = "部分方言词尾补元音"

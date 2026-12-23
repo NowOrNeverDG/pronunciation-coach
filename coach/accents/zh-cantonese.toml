@@ -1,0 +1,34 @@
+id = "zh-cantonese"
+name = "广东 / 香港 / 澳门（粤语区）"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "final_drop"
+prior = 0.35
+note = "粤语入声以 p/t/k 收尾但不爆破，英语词尾辅音容易“只做口型不出声”：night → nigh"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.08
+note = "粤语习惯辅音收尾，反而较少加“额”"
+
+[[pattern]]
+tag = "th"
+prior = 0.55
+note = "th 常读成 f / d：three → free，this → dis"
+
+[[pattern]]
+tag = "n_l"
+prior = 0.25
+note = "懒音：n 开头读成 l：no → low"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.25
+note = "粤语没有 /v/：very → wery / fery"
+
+[[pattern]]
+tag = "r_l"
+prior = 0.15
+note = "r 有时读成 l 或 w"

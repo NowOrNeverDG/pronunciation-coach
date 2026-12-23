@@ -1,0 +1,19 @@
+id = "zh-sichuan"
+name = "四川 / 重庆"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "n_l"
+prior = 0.40
+note = "西南官话 n/l 不分：night ↔ light"
+
+[[pattern]]
+tag = "ng_n"
+prior = 0.30
+note = "前后鼻音不分：sing ↔ sin，thing ↔ thin"
+
+[[pattern]]
+tag = "f_h"
+prior = 0.15
+note = "部分地区 f/h 混用：fat ↔ hat"

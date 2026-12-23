@@ -1,0 +1,24 @@
+id = "zh-fujian"
+name = "福建 / 台湾（闽语区）"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "n_l"
+prior = 0.30
+note = "闽语区 n/l 常混：night ↔ light"
+
+[[pattern]]
+tag = "f_h"
+prior = 0.35
+note = "闽语缺少 /f/，常读成 /h/：coffee → co-hee"
+
+[[pattern]]
+tag = "ng_n"
+prior = 0.25
+note = "前后鼻音易混"
+
+[[pattern]]
+tag = "th"
+prior = 0.50
+note = "th 常读成 s / d"

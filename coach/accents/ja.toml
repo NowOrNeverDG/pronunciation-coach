@@ -1,0 +1,38 @@
+id = "ja"
+name = "日本語"
+language = "日本語"
+
+[[pattern]]
+tag = "r_l"
+prior = 0.45
+note = "日语只有一个流音 ら行：right ↔ light，rice ↔ lice"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.40
+note = "日语音节以元音结尾，辅音后补元音：strike → sutoraiku，good → goodo"
+
+[[pattern]]
+tag = "th"
+prior = 0.50
+note = "th 读成 s / z：think → sink"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.25
+note = "/v/ 常读成 /b/：very → bery"
+
+[[pattern]]
+tag = "f_h"
+prior = 0.20
+note = "ふ 是双唇擦音，food 听起来接近 hood"
+
+[[pattern]]
+tag = "ae"
+prior = 0.35
+note = "/æ/ 读成 /a/：cat → kat"
+
+[[pattern]]
+tag = "vowel_length"
+prior = 0.25
+note = "长短元音和日语长音对应不准：ship ↔ sheep"

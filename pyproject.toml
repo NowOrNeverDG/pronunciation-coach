@@ -1,0 +1,31 @@
+[project]
+name = "pronunciation-coach"
+version = "0.0.1"
+description = "Listens while you read anything on screen and corrects your English pronunciation"
+requires-python = ">=3.11,<3.13"
+license = "AGPL-3.0-or-later"
+authors = [{ name = "NowOrNeverDG" }]
+dependencies = [
+    "numpy",
+    "sounddevice",
+    "soundfile",
+    "mlx-whisper",
+    "torch",
+    "transformers",
+    "phonemizer",
+    "espeakng-loader",
+    "rapidfuzz",
+    "socksio",
+    "pyobjc-framework-Vision",
+    "pyobjc-framework-Quartz",
+]
+
+[project.scripts]
+coach = "coach.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["coach"]

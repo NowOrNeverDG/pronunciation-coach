@@ -1,0 +1,14 @@
+id = "zh-north"
+name = "北方 / 东北 / 京津"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.25
+note = "儿化和拖音习惯让词尾“额”更明显"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.20
+note = "部分地区 w 开头的字读成 v（“喂”读 vei），英语里 v/w 反而容易互换"

@@ -1,0 +1,38 @@
+id = "zh"
+name = "中文母语（通用）"
+language = "中文"
+
+[[pattern]]
+tag = "th"
+prior = 0.45
+note = "普通话没有齿间音，th 常被读成 s / z / f / d"
+
+[[pattern]]
+tag = "final_schwa"
+prior = 0.20
+note = "普通话音节几乎都以元音或 n/ng 结尾，辅音结尾容易补一个“额”：book → book-er"
+
+[[pattern]]
+tag = "final_drop"
+prior = 0.15
+note = "同上原因，词尾辅音也常被弱化或吞掉：need → nee"
+
+[[pattern]]
+tag = "vowel_length"
+prior = 0.30
+note = "普通话不区分长短元音：ship / sheep 读成一样"
+
+[[pattern]]
+tag = "ae"
+prior = 0.30
+note = "普通话没有 /æ/，常读成 /ɛ/：bad → bed"
+
+[[pattern]]
+tag = "v_w"
+prior = 0.15
+note = "普通话没有 /v/，常读成 /w/：very → wery"
+
+[[pattern]]
+tag = "voicing"
+prior = 0.20
+note = "普通话的 b/d/g 实际是不送气清音，词尾浊辅音容易清化：bad → bat"

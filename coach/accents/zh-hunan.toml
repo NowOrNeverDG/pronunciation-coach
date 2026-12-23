@@ -1,0 +1,19 @@
+id = "zh-hunan"
+name = "湖南"
+parent = "zh"
+language = "中文"
+
+[[pattern]]
+tag = "n_l"
+prior = 0.40
+note = "湘方言多数地区 n/l 不分：night ↔ light，no ↔ low"
+
+[[pattern]]
+tag = "f_h"
+prior = 0.25
+note = "部分地区 f/h 混用：“湖南”读成“福兰”，英语里 fat ↔ hat"
+
+[[pattern]]
+tag = "ng_n"
+prior = 0.30
+note = "前后鼻音不分：sing ↔ sin"
